@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quản trị tài liệu • Mộc Vị RAG</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><div class="wrap top-inner"><div class="brand"><img src="assets/logo-moc-vi.svg" alt="Mộc Vị"><div><b>Mộc Vị • Quản lý tài liệu</b><span>Khu vực dành riêng cho chủ tiệm</span></div></div><a href="/">← Về website</a></div></header>
+  <main class="wrap">
+    <div class="hero"><div><div class="kicker">QUẢN LÝ NỘI DUNG</div><h1>Quản lý nội dung.<br><em>Đơn giản &amp; an toàn.</em></h1><p>Tải lên tài liệu giới thiệu, sản phẩm và chính sách để trợ lý Mộc Vị có thông tin tư vấn khách hàng.</p></div><div class="hero-art" aria-hidden="true"><div class="leaf">❦</div><div class="stats"><b>TXT</b><b>DOCX</b><b>XLSX</b></div></div></div>
+    <section class="panel sign-in" id="login-panel"><h2>🔐 Đăng nhập quản trị</h2><p>Nhập mật khẩu quản trị bạn đã tạo khi cài đặt. Không phải Gemini API key.</p><form id="login-form"><input id="admin-password" type="password" placeholder="Nhập mật khẩu quản trị" autocomplete="current-password" required><button class="primary" type="submit">Đăng nhập</button></form><p id="login-note" class="notice" role="status">Chưa kết nối quyền quản trị.</p></section>
+    <div id="dashboard" hidden>
+      <div class="overview"><div><span>TÀI LIỆU</span><strong id="total-count">0</strong><small>file đã đưa vào kho</small></div><div><span>CÔNG KHAI</span><strong id="public-count">0</strong><small>cho phép chatbot sử dụng</small></div><div><span>ĐOẠN TRI THỨC</span><strong id="chunk-count">0</strong><small>tìm kiếm theo câu hỏi</small></div></div>
+      <div class="admin-toolbar"><span>Chỉ chủ tiệm có thể thêm, chỉnh sửa hoặc xóa tài liệu.</span><button id="logout" class="secondary" type="button">Đăng xuất</button></div>
+      <section class="panel upload-panel"><div class="section-title"><div><span class="kicker">THÊM NỘI DUNG</span><h2>Tải tài liệu lên</h2></div><span class="small-pill">Tối đa 8 MB/file</span></div><form id="upload-form"><label for="doc-file" class="drop-zone"><span class="file-emoji">📂</span><strong>Chọn tệp từ máy tính</strong><small>Hỗ trợ .txt, .docx, .xlsx</small><span class="file-selection" id="selected-file">Chưa chọn tệp</span></label><input id="doc-file" type="file" accept=".txt,.docx,.xlsx" required hidden><label class="visibility"><input type="checkbox" id="file-public"><span><b>Cho phép trợ lý sử dụng tài liệu để tư vấn khách</b><small>Mặc định tắt để bảo vệ công thức riêng và thông tin nội bộ.</small></span></label><button class="primary block" type="submit" id="upload-button">+ Thêm vào kho tài liệu</button></form><p id="upload-note" class="notice" role="status"></p></section>
+      <section class="panel library"><div class="section-title"><div><span class="kicker">KHO TÀI LIỆU</span><h2>Quản lý tài liệu</h2></div><button id="refresh" class="secondary" type="button">↻ Làm mới</button></div><p class="muted">Chỉ tài liệu được bật <b>Cho trợ lý sử dụng</b> mới được dùng khi trả lời khách. Tài liệu riêng tư không được gửi cho Gemini.</p><div id="documents" class="document-list"></div></section>
+    </div>
+  </main>
+  <footer class="foot"><div class="wrap">Mộc Vị • Trang quản trị nội dung</div></footer>
+</body>
+</html>

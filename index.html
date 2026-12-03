@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e6">
+  <meta name="description" content="Mộc Vị - bộ sưu tập bánh biscotti với ba hương vị: kỷ tử, sơn tra (táo mèo) và hạt sen. Khám phá sản phẩm và hỏi đáp cùng Mộc Vị.">
+  <title>Mộc Vị | Tinh hoa từ thiên nhiên</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="topbar"><span class="topbar-spark">✦</span> MỘC VỊ · TINH HOA TỪ THIÊN NHIÊN <span class="topbar-spark">✦</span></div>
+  <header class="site-header" id="dau-trang">
+    <div class="container nav-wrap">
+      <a href="#dau-trang" class="brand" aria-label="Mộc Vị - trở về đầu trang">
+        <img src="assets/logo-moc-vi.svg" width="156" height="72" alt="Logo Mộc Vị">
+      </a>
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="#san-pham">Bộ sưu tập</a>
+        <a href="#cau-chuyen">Câu chuyện Mộc Vị</a>
+        <a href="#cach-dat">Cách chọn bánh</a>
+        <a href="#hoi-dap">Hỏi đáp</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="nav-chat" class="nav-contact" type="button"><span class="nav-contact-dot" aria-hidden="true"></span> Hỏi Mộc Vị</button>
+        <button id="open-cart" class="icon-button cart-trigger" type="button" aria-label="Xem túi bánh đã chọn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14l1 12H4L5 9ZM9 10V7a3 3 0 0 1 6 0v3"/></svg>
+          <span id="cart-count" class="cart-count" hidden>0</span>
+        </button>
+        <button id="mobile-menu-btn" class="icon-button mobile-menu-btn" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-menu" hidden aria-label="Điều hướng di động">
+      <a href="#san-pham">Bộ sưu tập</a><a href="#cau-chuyen">Câu chuyện Mộc Vị</a><a href="#cach-dat">Cách chọn bánh</a><a href="#hoi-dap">Hỏi đáp</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="line-accent"></span> BISCOTTI · BA HƯƠNG VỊ THIÊN NHIÊN</div>
+          <h1 id="hero-title">Một chút <em>mộc,</em><br>trọn vẹn <em>vị.</em></h1>
+          <p id="hero-intro">Ba sắc vị biscotti được lấy cảm hứng từ kỷ tử, sơn tra và hạt sen. Khám phá bộ sưu tập Mộc Vị và chọn hương vị dành cho khoảnh khắc của bạn.</p>
+          <div class="hero-actions">
+            <a href="#san-pham" class="btn btn-primary">Khám phá bộ sưu tập <span aria-hidden="true">↗</span></a>
+            <button id="hero-chat" class="btn btn-secondary" type="button">Nhờ tư vấn chọn vị <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="hero-meta"><span class="hero-meta-line"></span><span><strong>03 hương vị</strong><br>Ba câu chuyện, một tinh thần Mộc Vị</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-frame"><img src="assets/moc-vi-bo-suu-tap.jpg" width="1024" height="682" alt="Ba hộp bánh biscotti Mộc Kỷ Tử, Mộc Sơn Tra và Mộc Liên" fetchpriority="high"></div>
+          <div class="hero-picture-caption"><span>01 — 03</span><span>BỘ SƯU TẬP MỘC VỊ</span></div>
+          <div class="hero-seal" aria-hidden="true"><span>BISCOTTI</span><strong>03</strong><span>HƯƠNG VỊ</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <section class="manifesto-strip" aria-label="Điểm nổi bật của bộ sưu tập">
+      <div class="container manifesto-grid">
+        <div><span class="manifesto-icon">❋</span><span>GỢI CẢM HỨNG TỪ THIÊN NHIÊN</span></div>
+        <div><span class="manifesto-icon">✧</span><span>BA HƯƠNG VỊ RIÊNG BIỆT</span></div>
+        <div><span class="manifesto-icon">❋</span><span>THIẾT KẾ HỘP TINH TẾ</span></div>
+      </div>
+    </section>
+
+    <section class="products-section section" id="san-pham" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-heading section-heading-split">
+          <div><span class="eyebrow eyebrow-brown"><span class="line-accent"></span> KHÁM PHÁ MỘC VỊ</span><h2 id="products-title">Bộ sưu tập <em>biscotti.</em></h2></div>
+          <p>Ba màu sắc, ba nét hương vị. Chọn dòng bánh phù hợp với sở thích của bạn.</p>
+        </div>
+        <div class="product-toolbar">
+          <div class="filters" id="category-filters" role="group" aria-label="Lọc sản phẩm"></div>
+          <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="product-search" placeholder="Tìm hương vị..." aria-label="Tìm tên hoặc hương vị bánh"></label>
+        </div>
+        <div class="products-grid" id="products-grid" aria-live="polite"></div>
+        <p class="demo-disclaimer"><span aria-hidden="true">ⓘ</span> Hình ảnh và tên sản phẩm theo mẫu bao bì cung cấp; giá, thành phần và thông tin đặt hàng sẽ được bổ sung sau khi xác nhận.</p>
+      </div>
+    </section>
+
+    <section class="story-section section" id="cau-chuyen" aria-labelledby="story-title">
+      <div class="container story-grid">
+        <div class="story-art"><div class="story-art-frame"><img src="assets/moc-lien.jpg" loading="lazy" alt="Hộp Mộc Liên với hình ảnh hoa sen và những lát biscotti"></div><div class="story-caption">TỪ SẮC MÀU · ĐẾN HƯƠNG VỊ <span>✳</span></div></div>
+        <div class="story-copy">
+          <span class="eyebrow eyebrow-brown"><span class="line-accent"></span> CÂU CHUYỆN THƯƠNG HIỆU</span>
+          <h2 id="story-title">Mộc mạc,<br><em>tinh tế.</em></h2>
+          <p id="story-paragraph">Mộc Vị mang đến ba lựa chọn bánh biscotti với ngôn ngữ thiết kế gợi nhắc thiên nhiên: sắc đỏ của kỷ tử, sắc nâu ấm của sơn tra và sắc xanh của hạt sen.</p>
+          <div class="story-detail"><span>01</span><div><strong>Mộc Kỷ Tử</strong><small>Sắc đỏ trầm — Biscotti vị kỷ tử</small></div></div>
+          <div class="story-detail"><span>02</span><div><strong>Mộc Sơn Tra</strong><small>Sắc nâu đất — Biscotti vị táo mèo</small></div></div>
+          <div class="story-detail"><span>03</span><div><strong>Mộc Liên</strong><small>Sắc xanh dịu — Biscotti vị hạt sen</small></div></div>
+          <a href="#san-pham" class="inline-link">Gặp gỡ cả ba hương vị <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-section section" id="cach-dat" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="center-heading"><span class="eyebrow eyebrow-brown"><span class="line-accent"></span> KHÔNG CẦN TẠO TÀI KHOẢN</span><h2 id="steps-title">Chọn bánh <em>thật nhẹ nhàng.</em></h2><p>Ghé xem, chọn vị yêu thích, rồi lưu lại lời nhắn của bạn.</p></div>
+        <div class="steps-grid">
+          <div class="step"><span class="step-num">01</span><span class="step-icon">◌</span><h3>Khám phá hương vị</h3><p>Xem các hộp biscotti, tìm hiểu tên vị và thông tin từng sản phẩm.</p></div>
+          <div class="step"><span class="step-num">02</span><span class="step-icon">✧</span><h3>Thêm vào túi bánh</h3><p>Chọn những hộp bạn quan tâm và lưu số lượng mong muốn.</p></div>
+          <div class="step"><span class="step-num">03</span><span class="step-icon">↗</span><h3>Gửi lời nhắn</h3><p>Sao chép nội dung hỏi mua, gửi qua kênh liên hệ sau khi Mộc Vị công bố.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section" id="hoi-dap" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-intro"><span class="eyebrow eyebrow-brown"><span class="line-accent"></span> CÂU HỎI THƯỜNG GẶP</span><h2 id="faq-title">Bạn hỏi,<br><em>Mộc Vị trả lời.</em></h2><p>Tìm hiểu sản phẩm theo cách bạn thích: xem các câu hỏi phổ biến, hoặc trò chuyện với trợ lý tư vấn.</p><button id="faq-chat" class="btn btn-primary" type="button">Trò chuyện với Mộc Vị <span aria-hidden="true">↗</span></button></div>
+        <div class="faq-items" id="faq-items"></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="lien-he" aria-labelledby="contact-title">
+      <div class="container contact-banner">
+        <div class="contact-ornament" aria-hidden="true">✳</div>
+        <div class="contact-copy"><span class="eyebrow">THÊM MỘT CHÚT VỊ, THÊM MỘT CHÚT VUI</span><h2 id="contact-title">Bạn đã chọn được<br><em>hương vị của mình?</em></h2><p>Mở túi bánh, xem lại các sản phẩm yêu thích và chuẩn bị lời nhắn dành cho Mộc Vị.</p></div>
+        <button id="contact-cart" class="btn btn-light" type="button">Xem túi bánh của bạn <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-about"><img src="assets/logo-moc-vi.svg" alt="Logo Mộc Vị" width="164" height="74"><p>Biscotti với những sắc vị gợi cảm hứng từ thiên nhiên.</p></div>
+      <div class="footer-links"><strong>Khám phá</strong><a href="#san-pham">Bộ sưu tập</a><a href="#cau-chuyen">Câu chuyện Mộc Vị</a><a href="#hoi-dap">Câu hỏi thường gặp</a></div>
+      <div class="footer-contact"><strong>Liên hệ</strong><div id="contact-info">Đang cập nhật thông tin liên hệ.</div></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> <span id="copyright-brand">Mộc Vị</span>. Website giới thiệu sản phẩm.</span><a href="#dau-trang">Trở về đầu trang ↑</a></div>
+  </footer>
+
+  <button id="floating-chat" class="floating-chat" type="button" aria-label="Mở chatbot Mộc Vị" aria-expanded="false"><span class="floating-chat-icon">✳</span><span>Hỏi Mộc Vị</span></button>
+  <section id="chat-panel" class="chat-panel" aria-label="Trợ lý hỏi đáp Mộc Vị" aria-hidden="true">
+    <div class="chat-head"><div class="chat-avatar">✳</div><div><strong>Trợ lý Mộc Vị</strong><small><span class="online-dot"></span> Luôn sẵn sàng hỗ trợ bạn</small></div><button id="close-chat" class="close-btn" type="button" aria-label="Đóng chatbot">×</button></div>
+    <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+    <div class="chat-suggestions" id="chat-suggestions"></div>
+    <form id="chat-form" class="chat-form"><input id="chat-input" placeholder="Bạn muốn hỏi Mộc Vị điều gì?" maxlength="320" autocomplete="off" aria-label="Câu hỏi cho trợ lý" required><button aria-label="Gửi câu hỏi" type="submit">➜</button></form>
+    <p class="chat-footnote">Mộc Vị luôn sẵn lòng giúp bạn chọn bánh phù hợp ♡</p>
+  </section>
+
+  <div id="drawer-overlay" class="overlay" hidden></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-label="Túi bánh Mộc Vị" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow eyebrow-brown">SẢN PHẨM BẠN QUAN TÂM</span><h2>Túi bánh của bạn <span id="drawer-cart-count">(0)</span></h2></div><button class="close-btn close-dark" type="button" id="close-cart" aria-label="Đóng túi bánh">×</button></div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-summary"><div class="subtotal"><span>Tổng dự kiến</span><strong id="cart-total">Đang cập nhật</strong></div><p>Giá và tình trạng hàng sẽ được cửa hàng xác nhận khi đặt mua.</p><button class="btn btn-primary copy-order" id="copy-order" type="button">Sao chép lời nhắn hỏi mua <span aria-hidden="true">↗</span></button><div id="cart-contact-actions" class="cart-contact-actions"></div><button class="clear-cart" id="clear-cart" type="button">Xóa danh sách đã chọn</button></div>
+  </aside>
+
+  <dialog id="product-dialog" class="product-dialog" aria-labelledby="dialog-title">
+    <button class="close-btn dialog-close" id="close-dialog" type="button" aria-label="Đóng chi tiết sản phẩm">×</button>
+    <div class="dialog-grid"><div class="dialog-image-wrap"><img id="dialog-image" src="assets/moc-ky-tu.jpg" alt=""></div><div class="dialog-info"><span id="dialog-category" class="eyebrow eyebrow-brown"></span><h2 id="dialog-title"></h2><p id="dialog-description"></p><strong id="dialog-price" class="dialog-price"></strong><dl><dt>Thành phần & lưu ý</dt><dd id="dialog-ingredients"></dd><dt>Bảo quản</dt><dd id="dialog-storage"></dd></dl><button id="dialog-add" class="btn btn-primary" type="button">Thêm vào túi bánh +</button></div></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

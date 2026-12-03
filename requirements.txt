@@ -1,0 +1,8 @@
+Flask>=3.0,<4.0
+python-dotenv>=1.0,<2.0
+google-genai>=1.0,<4.0
+json5>=0.9,<1.0
+python-docx>=1.1,<2.0
+openpyxl>=3.1,<4.0
+
+#mật khẩu admin: 1111111111
